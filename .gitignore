@@ -37,3 +37,6 @@ htmlcov/
 # Upload artifacts
 static/uploads/*
 !static/uploads/.gitkeep
+
+# Duplicate folder
+PLACEMENT PORTAL/
